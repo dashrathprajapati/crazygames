@@ -1,54 +1,412 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width,initial-scale=1" />
-<title>Privacy Policy – Stack Tower</title>
-<style>
-  body{margin:0;font-family:"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#0f0c29;color:#e5e7eb;line-height:1.7}
-  main{max-width:760px;margin:0 auto;padding:40px 22px 60px}
-  h1{color:#fde68a;margin-bottom:4px}
-  h2{color:#c4b5fd;margin-top:32px;font-size:20px}
-  a{color:#fde68a}
-  .updated{opacity:.7;font-size:14px}
-</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="robots" content="index, follow">
+    <meta name="description" content="Privacy Policy explaining how Stack Tower handles local game progress, browser storage, and CrazyGames SDK services.">
+
+    <title>Privacy Policy | Stack Tower</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f5f7fb;
+            color: #303846;
+            line-height: 1.75;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 45px;
+            background: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 4px 24px rgba(0, 0, 0, 0.06);
+        }
+
+        .brand {
+            color: #536dfe;
+            font-size: 14px;
+            font-weight: bold;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+        }
+
+        h1 {
+            margin: 12px 0;
+            color: #172033;
+            font-size: 34px;
+            line-height: 1.3;
+        }
+
+        h2 {
+            margin-top: 32px;
+            margin-bottom: 10px;
+            color: #202c40;
+            font-size: 20px;
+        }
+
+        p, li {
+            font-size: 15px;
+        }
+
+        a {
+            color: #465fe5;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .updated {
+            margin-bottom: 30px;
+            color: #788397;
+            font-size: 13px;
+        }
+
+        .intro {
+            padding: 18px 20px;
+            background: #f1f4ff;
+            border-left: 4px solid #536dfe;
+            border-radius: 5px;
+        }
+
+        .highlight {
+            padding: 16px 20px;
+            margin: 20px 0;
+            background: #f7f8fa;
+            border: 1px solid #e7eaf0;
+            border-radius: 7px;
+        }
+
+        footer {
+            margin-top: 45px;
+            padding-top: 22px;
+            border-top: 1px solid #e8ebf1;
+            color: #8791a2;
+            font-size: 13px;
+            text-align: center;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                margin: 0;
+                padding: 26px 20px;
+                border-radius: 0;
+            }
+
+            h1 {
+                font-size: 28px;
+            }
+
+            h2 {
+                font-size: 18px;
+            }
+        }
+    </style>
 </head>
+
 <body>
-<main>
-  <h1>Privacy Policy</h1>
-  <p class="updated">Last updated: [DATE]</p>
 
-  <p>This Privacy Policy explains how <strong>[YOUR NAME / COMPANY]</strong> ("we", "us") handles information in the game <strong>Stack Tower</strong> ("the Game"), which is played in web browsers, including on CrazyGames.</p>
+<main class="container">
 
-  <h2>1. Information we collect</h2>
-  <p>We do not require you to create an account, and we do not ask for your name, email address, or any other personal details to play.</p>
-  <p>The Game may store the following information on your device using your browser's local storage:</p>
-  <ul>
-    <li>Your best score, so it can be shown the next time you play.</li>
-  </ul>
-  <p>This data stays on your device. We do not receive or store it on our servers.</p>
+    <div class="brand">Stack Tower</div>
 
-  <h2>2. Third-party services</h2>
-  <p>The Game runs inside the CrazyGames platform and uses the CrazyGames SDK to handle gameplay events and advertising. The platform may collect technical information such as browser type, device type, approximate location derived from IP address, and usage data, in accordance with its own privacy policy. Please review the CrazyGames privacy policy at <a href="https://www.crazygames.com/privacy" target="_blank" rel="noopener">crazygames.com/privacy</a> for details.</p>
-  <p>Advertisements shown in the Game may be served by third-party ad providers that use cookies or similar technologies. We do not control these providers.</p>
+    <h1>Privacy Policy</h1>
 
-  <h2>3. Cookies</h2>
-  <p>The Game itself does not set cookies. Cookies or similar technologies may be used by CrazyGames or its advertising partners as described above.</p>
+    <p class="updated">Last updated: December 11, 2026</p>
 
-  <h2>4. Children's privacy</h2>
-  <p>The Game is suitable for general audiences. We do not knowingly collect personal information from children under 13. If you believe a child has provided personal information to us, please contact us so we can address it.</p>
+    <div class="intro">
+        Your privacy matters. This Privacy Policy explains
+        how Stack Tower handles game progress, browser
+        storage, advertising integration, and information
+        processed through third-party platform services.
+    </div>
 
-  <h2>5. Data security</h2>
-  <p>Because the Game stores only a best score locally on your device, there is no personal data on our servers to secure. You can clear this data at any time through your browser's settings.</p>
+    <h2>1. Introduction</h2>
 
-  <h2>6. Your choices</h2>
-  <p>You can delete the Game's saved data by clearing your browser's local storage for the site, or by using your browser's "Clear site data" option. You can also manage advertising preferences through your browser or device settings.</p>
+    <p>
+        This Privacy Policy applies to the browser-based
+        game Stack Tower when distributed through
+        CrazyGames or other supported platforms.
+    </p>
 
-  <h2>7. Changes to this policy</h2>
-  <p>We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated date.</p>
+    <p>
+        Stack Tower is designed to provide a casual
+        gaming experience without requiring players to
+        create an account or register with the game
+        developer.
+    </p>
 
-  <h2>8. Contact us</h2>
-  <p>If you have questions about this Privacy Policy, contact us at <a href="mailto:[YOUR EMAIL]">[YOUR EMAIL]</a>.</p>
+    <h2>2. Information We Collect</h2>
+
+    <p>
+        We do not operate our own backend server or
+        external analytics service for Stack Tower.
+    </p>
+
+    <p>
+        The game does not independently request personal
+        information such as a player's name, email address,
+        telephone number, or home address.
+    </p>
+
+    <p>
+        The game uses browser storage for gameplay-related
+        information, as explained below.
+    </p>
+
+    <h2>3. Browser Local Storage</h2>
+
+    <p>
+        Stack Tower may use the browser's localStorage
+        feature to save information needed for the game
+        experience.
+    </p>
+
+    <p>This information may include:</p>
+
+    <ul>
+        <li>Game progress and saved scores.</li>
+        <li>Gameplay preferences and settings.</li>
+        <li>Other information required to restore the
+            local game experience.</li>
+    </ul>
+
+    <p>
+        This information is stored in the browser on
+        the player's device and is not transmitted to
+        a developer-operated backend server.
+    </p>
+
+    <p>
+        Players can remove locally stored game information
+        through their browser settings. Clearing browser
+        data may delete saved progress and preferences.
+    </p>
+
+    <h2>4. CrazyGames SDK and Platform Services</h2>
+
+    <p>
+        When Stack Tower is played through CrazyGames,
+        the game integrates CrazyGames HTML5 SDK version 3.
+    </p>
+
+    <p>
+        The SDK is used for supported platform functionality,
+        including:
+    </p>
+
+    <ul>
+        <li>Advertising integration through the CrazyGames SDK.</li>
+        <li>Gameplay start and stop event reporting.</li>
+        <li>Communication with supported CrazyGames
+            platform services.</li>
+    </ul>
+
+    <p>
+        Gameplay start and stop events allow CrazyGames
+        to measure gameplay activity and platform
+        performance.
+    </p>
+
+    <p>
+        CrazyGames and its advertising partners may
+        independently process technical information,
+        browser or device information, identifiers,
+        advertising-related information, and other
+        information as described in their own privacy
+        and cookie policies.
+    </p>
+
+    <p>
+        Such processing is performed by the relevant
+        third-party services under their own applicable
+        policies and consent mechanisms.
+    </p>
+
+    <div class="highlight">
+        <strong>Important:</strong>
+        Stack Tower does not operate the CrazyGames
+        advertising network and does not control how
+        CrazyGames or its advertising partners independently
+        process information.
+    </div>
+
+    <p>
+        For more information, please review the official
+        <a href="https://www.crazygames.com/privacy-policy"
+           target="_blank"
+           rel="noopener noreferrer">
+            CrazyGames Privacy Policy
+        </a>.
+    </p>
+
+    <h2>5. Cookies and Similar Technologies</h2>
+
+    <p>
+        Stack Tower itself does not intentionally set
+        advertising or analytics cookies through a
+        developer-operated analytics service.
+    </p>
+
+    <p>
+        However, CrazyGames and its third-party service
+        providers may use cookies, local storage,
+        advertising identifiers, or similar technologies
+        to provide platform functionality, advertising,
+        security, and other services.
+    </p>
+
+    <p>
+        These technologies are subject to the applicable
+        third-party policies and consent choices.
+    </p>
+
+    <h2>6. Analytics and Tracking</h2>
+
+    <p>
+        We do not integrate external analytics services
+        such as Google Analytics or independent
+        advertising trackers into Stack Tower.
+    </p>
+
+    <p>
+        Gameplay start and stop events may nevertheless
+        be communicated through the CrazyGames SDK.
+        These events are part of the platform integration
+        and are processed by CrazyGames according to
+        its applicable policies.
+    </p>
+
+    <h2>7. Third-Party Services and Websites</h2>
+
+    <p>
+        Stack Tower may rely on third-party platform
+        services for hosting, advertising, and game
+        distribution.
+    </p>
+
+    <p>
+        These services may have their own privacy
+        policies and data processing practices.
+        We encourage players to review those policies
+        before using the relevant services.
+    </p>
+
+    <h2>8. Children's Privacy</h2>
+
+    <p>
+        Stack Tower is distributed through platforms
+        that may have age requirements and content
+        standards.
+    </p>
+
+    <p>
+        We do not knowingly request or collect personal
+        information directly from children through
+        a developer-operated account or registration
+        system.
+    </p>
+
+    <p>
+        Any information processing performed by
+        CrazyGames or its advertising partners is
+        governed by their applicable policies and
+        age-related consent requirements.
+    </p>
+
+    <h2>9. Data Security and Retention</h2>
+
+    <p>
+        Game progress and preferences stored by Stack
+        Tower are maintained in the player's browser.
+        Their retention depends on browser settings,
+        storage availability, and whether the player
+        clears their browser data.
+    </p>
+
+    <p>
+        We do not maintain a developer-operated database
+        containing player game progress or personal
+        information.
+    </p>
+
+    <h2>10. Your Privacy Choices</h2>
+
+    <p>
+        You can manage or remove locally stored game
+        information using your browser's site data
+        and storage settings.
+    </p>
+
+    <p>
+        Advertising and cookie preferences on CrazyGames
+        can be managed through the options provided
+        by CrazyGames.
+    </p>
+
+    <p>
+        You can also review the applicable privacy
+        information and choices provided by the
+        relevant third-party services.
+    </p>
+
+    <h2>11. Changes to This Privacy Policy</h2>
+
+    <p>
+        We may update this Privacy Policy if the game
+        functionality, SDK integration, data practices,
+        or applicable requirements change.
+    </p>
+
+    <p>
+        Updates will be published on this page with
+        a revised last-updated date.
+    </p>
+
+    <h2>12. Contact and Privacy Questions</h2>
+
+    <p>
+        If you have questions, concerns, or requests
+        relating to this Privacy Policy or the privacy
+        practices of Stack Tower, you can contact
+        the developer through the official GitHub
+        repository:
+    </p>
+
+    <p>
+        <a href="https://github.com/dashrathprajapati/crazygames/issues"
+           target="_blank"
+           rel="noopener noreferrer">
+            Stack Tower Privacy Support - GitHub Issues
+        </a>
+    </p>
+
+    <p>
+        Please do not post passwords, sensitive personal
+        information, or private account details in
+        public GitHub issues.
+    </p>
+
+    <footer>
+        &copy; 2026 Stack Tower. All rights reserved.
+        <br>
+        Privacy Policy
+    </footer>
+
 </main>
+
 </body>
 </html>
